@@ -185,8 +185,19 @@ randomizers:
     added-date: 1900-01-01
 -   games:
     - The Legend of Zelda
+    identifier: Zelda One Randomizer App (ZORA)
+    url: https://zora.gg/
+    multiworld: Archipelago
+    comment: '[Source code](https://github.com/tetraly/zora)'
+    opensource: true
+    ai: true
+    updated-date: 2026-12-01
+    added-date: 2026-12-01
+-   games:
+    - The Legend of Zelda
     identifier: tetraly's
     url: https://github.com/tetraly/zelda-randomizer
+    obsolete: true
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
