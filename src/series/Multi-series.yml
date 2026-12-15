@@ -554,6 +554,16 @@ randomizers:
 -   games:
     - Super Metroid
     - 'The Legend of Zelda: A Link to the Past'
+    identifier: SMZ3 Universe
+    url: https://github.com/doctor-utsugi/smz3-universe
+    multiworld: Other
+    comment: 'Offline C port of [SMZ3Randomizer](https://github.com/TheTrackerCouncil/SMZ3Randomizer) for Android, 3DS, Windows, Linux and macOS'
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15
+-   games:
+    - Super Metroid
+    - 'The Legend of Zelda: A Link to the Past'
     identifier: Super Metroid and A Link to the Past Crossover Randomizer
     url: https://samus.link/
     multiworld: Other
