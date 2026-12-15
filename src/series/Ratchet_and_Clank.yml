@@ -5,6 +5,9 @@ games:
     Ratchet & Clank Collection:
         genres: []
         platforms: []
+    'Ratchet & Clank: Rift Apart':
+        genres: []
+        platforms: []
     Ratchet & Clank:
         genres: []
         platforms: []
@@ -56,3 +59,12 @@ randomizers:
     multiworld: Archipelago
     updated-date: 2026-05-04
     added-date: 2026-05-04
+-   games:
+    - 'Ratchet & Clank: Rift Apart'
+    identifier: ultramegaray0-lgtm
+    url: https://github.com/ultramegaray0-lgtm/RatchetRA/releases
+    comment: 'Requires [rivet_hook](https://github.com/neptuwunium/rivet_hook/releases). [README here](https://github.com/ultramegaray0-lgtm/RatchetRA/tree/main#ratchet--clank-rift-apart-randomizer).'
+    opensource: true
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15
