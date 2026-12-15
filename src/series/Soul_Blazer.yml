@@ -32,3 +32,9 @@ randomizers:
     comment: '[Discord server](https://discord.com/invite/NkdvaHp) for support'
     updated-date: 1900-01-01
     added-date: 1900-01-01
+-   games:
+    - Terranigma
+    identifier: GaiaRando
+    url: https://gaiarando.com
+    updated-date: 2026-06-13
+    added-date: 2026-06-13
