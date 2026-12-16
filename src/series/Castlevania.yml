@@ -83,14 +83,6 @@ randomizers:
     added-date: 1900-01-01
 -   games:
     - 'Castlevania: Symphony of the Night'
-    identifier: "Castlevania: SOTN Randomizer"
-    url: https://www.symphonyrando.fun
-    comment: 'The premiere, community-driven SOTN Randomizer for PlayStation. Includes Relic, Item, Color, Enemy Stats, and Shop Price randomizers. Also Includes a Boss Rush Mode. 3snow_p7im (Wild Mouse) created this from the Python version created by setz. Current development team is eldri7ch, MottZilla, and SacredLucy with many community contribtutions. Browser version here: <https://sotn.io/> Launcher Application here: <https://github.com/LuciaRolon/SotNRandomizerLauncher/releases> GitHub here: <https://github.com/3snowp7im/SotN-Randomizer>'
-    updated-date: 2024-12-03
-    added-date: 1900-01-01
-    opensource: true
--   games:
-    - 'Castlevania: Symphony of the Night'
     identifier: "SOTN Area Rando" 
     url: https://github.com/MottZilla/SOTN_AR
     comment: "MottZilla's Area Randomizer for PlayStation, this application also includes Richter Randomizer, a randomizer for the PSP version, and the Randomizer for the Sega Saturn version of SOTN (Including the Ultimate Edition Romhack)."
@@ -98,9 +90,9 @@ randomizers:
     added-date: 2024-12-03
 -   games:
     - 'Castlevania: Symphony of the Night'
-    identifier: "SOTN X-Box Rando"
+    identifier: "SOTN Xbox Rando"
     url: https://github.com/MottZilla/SOTN_XB_RANDO
-    comment: "MottZilla's Randomizer for the XBLA version of SOTN Includes many of the same presets as the PlayStation's community version. Only works with the Canary build of the Xenia emulator or on Modded X-Box 360's."
+    comment: "MottZilla's Randomizer for the XBLA version of SOTN Includes many of the same presets as the PlayStation's community version. Only works with the Canary build of the Xenia emulator or on Modded Xbox 360's."
     updated-date: 2024-12-03
     added-date: 2024-12-03
 -   games:
@@ -109,14 +101,22 @@ randomizers:
     url: https://raw.githubusercontent.com/josephstevenspgh/SotN-Relic-Randomizer/master/relicrando.py
     obsolete: true
     opensource: true
-    comment: "For PlayStation 1; Requires [Python 2](https://www.python.org/downloads/) and [PS1 2352 image EDC/ECC recalculator](https://www.romhacking.net/utilities/1264/) - Game data to patch should be named `Castlevania - Symphony of the Night (USA) (Track 1).bin`"
+    comment: "For PlayStation; Requires [Python 2](https://www.python.org/downloads/) and [PS1 2352 image EDC/ECC recalculator](https://www.romhacking.net/utilities/1264/) - Game data to patch should be named `Castlevania - Symphony of the Night (USA) (Track 1).bin`"
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
     - 'Castlevania: Symphony of the Night'
+    identifier: Wild Mouse's
+    url: https://sotn.io/
+    comment: '[Source code here](https://github.com/sotnrando/sotnrando/tree/master). [Alternate site here](https://www.symphonyrando.fun).'
+    opensource: true
+    updated-date: 2026-12-16
+    added-date: 2026-12-16
+-   games:
+    - 'Castlevania: Symphony of the Night'
     identifier: MottZilla's SotN Integrated Rando
     url: https://github.com/MottZilla/SotN_Integrated_Rando
-    comment: Integrated Randomizer for Castlevania Symphony of the Night for Playstation.
+    comment: Integrated Randomizer for Castlevania Symphony of the Night for PlayStation.
     updated-date: 2026-05-04
     added-date: 2026-05-04
     opensource: false

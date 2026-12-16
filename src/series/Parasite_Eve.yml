@@ -2,6 +2,9 @@ name: Parasite Eve
 comment: ''
 sub-series: []
 games:
+    Parasite Eve:
+        genres: []
+        platforms: []
     Parasite Eve II:
         genres: []
         platforms: []
@@ -12,3 +15,10 @@ randomizers:
     url: https://drive.google.com/file/d/1E_OVyGw23XOAyMGlB-tkigvj1ruuktRN/view
     updated-date: 1900-01-01
     added-date: 1900-01-01
+-   games:
+    - Parasite Eve
+    identifier: Randomize Eve
+    url: https://github.com/E-Limes69/Randomize-Eve
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15

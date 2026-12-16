@@ -19,3 +19,10 @@ randomizers:
     multiworld: Archipelago
     updated-date: 1900-01-01
     added-date: 1900-01-01
+-   games:
+    - 'Lufia II: Rise of the Sinistrals'
+    identifier: RandoShot
+    url: https://lufia2.randoshot.net/
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15

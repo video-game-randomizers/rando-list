@@ -1,0 +1,15 @@
+name: Zone of the Enders
+comment: ''
+sub-series: []
+games:
+    'Zone of the Enders 2: The 2nd Runner Mars':
+        genres: []
+        platforms: []
+randomizers:
+-   games:
+    - 'Zone of the Enders 2: The 2nd Runner Mars'
+    identifier: ADA ZOE2 Randomiser
+    url: https://github.com/misterproton864-spec/ADA-ZOE2-Randomiser/releases
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15

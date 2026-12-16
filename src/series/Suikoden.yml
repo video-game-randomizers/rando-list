@@ -1,0 +1,21 @@
+name: Suikoden
+comment: ''
+sub-series: []
+games:
+    'Suikoden I HD Remaster: Gate Rune War':
+        genres: []
+        platforms: []
+    'Suikoden II HD Remaster: Dunan Unification War':
+        genres: []
+        platforms: []
+randomizers:
+-   games:
+    - 'Suikoden I HD Remaster: Gate Rune War'
+    - 'Suikoden II HD Remaster: Dunan Unification War'
+    identifier: Stars of Destiny
+    url: https://suikodenrand.github.io/
+    comment: '[Source code](https://github.com/suikodenrand/suikodenrando)'
+    opensource: true
+    ai: true
+    updated-date: 2026-12-15
+    added-date: 2026-12-15
