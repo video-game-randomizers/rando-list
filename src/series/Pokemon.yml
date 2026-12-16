@@ -1,7 +1,5 @@
 name: Pokémon
-comment: 'Note that for readability, the core games in this series may be referred
-
-    to one the following **Generation (Gen)** groupings instead of their full names. __Speedchoice
+comment: '__Speedchoice
 
     hacks are available on the [Pokemon Crystal Randomizer Central Discord server](https://discord.com/invite/nT56DbT)
 
@@ -85,10 +83,6 @@ games:
         platforms: []
         sub-series: Core
     (III) Pokémon CrystalDust (hack):
-        genres: []
-        platforms: []
-        sub-series: Core
-    (III) Pokémon Emerald Version:
         genres: []
         platforms: []
         sub-series: Core
@@ -256,7 +250,7 @@ randomizers:
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
-    - (III) Pokémon Emerald Version
+    - (III) Pokémon Emerald
     identifier: Archipelago
     url: https://archipelago.gg/tutorial/#Pokemon%20Emerald
     multiworld: Archipelago
@@ -376,7 +370,7 @@ randomizers:
 -   games:
     - (III) Pokémon FireRed Version
     - (III) Pokémon CrystalDust (hack)
-    - (III) Pokémon Emerald Version
+    - (III) Pokémon Emerald
     identifier: GBAXG
     url: https://kittypboxx.github.io/GBAXG/
     comment: Requires special emulator
