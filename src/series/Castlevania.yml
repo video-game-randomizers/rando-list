@@ -108,7 +108,7 @@ randomizers:
     - 'Castlevania: Symphony of the Night'
     identifier: Wild Mouse's
     url: https://sotn.io/
-    comment: '[Source code here](https://github.com/sotnrando/sotnrando/tree/master). [Alternate site here](https://www.symphonyrando.fun).'
+    comment: '[Launcher Application here](https://github.com/LuciaRolon/SotNRandomizerLauncher).'
     opensource: true
     updated-date: 2026-12-16
     added-date: 2026-12-16
