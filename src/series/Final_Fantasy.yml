@@ -330,6 +330,14 @@ randomizers:
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
+    - Final Fantasy VII
+    identifier: Planet's Echoes
+    url: https://planetsechoes.com
+    opensource: true
+    ai: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
+-   games:
     - Final Fantasy VIII
     - Final Fantasy VIII Remastered
     identifier: Maelstrom
