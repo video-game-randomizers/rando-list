@@ -48,6 +48,10 @@ games:
         genres: []
         platforms: []
         sub-series: Main
+    'Dragon Quest IX: Sentinels of the Starry Skies':
+        genres: []
+        platforms: []
+        sub-series: Main
 randomizers:
 -   games:
     - Dragon Quest
@@ -112,6 +116,14 @@ randomizers:
     url: https://github.com/playinful/DQ8-Rando
     updated-date: 1900-01-01
     added-date: 1900-01-01
+-   games:
+    - 'Dragon Quest IX: Sentinels of the Starry Skies'
+    identifier: DQIX-RANDOMIZER
+    url: https://github.com/DQIX/DQIX-RANDOMIZER/
+    opensource: true
+    ai: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
 -   games:
     - 'Dragon Quest Monsters: Joker'
     identifier: ExcaliburZero's
