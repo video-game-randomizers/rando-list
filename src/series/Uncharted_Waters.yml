@@ -2,10 +2,20 @@ name: Uncharted Waters
 comment: ''
 sub-series: []
 games:
+    Uncharted Waters:
+        genres: []
+        platforms: []
     'Uncharted Waters: New Horizons':
         genres: []
         platforms: []
 randomizers:
+-   games:
+    - Uncharted Waters
+    identifier: aaron2u2's
+    url: https://aaron2u2.github.io/uncharted-waters-randomizer/
+    ai: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
 -   games:
     - 'Uncharted Waters: New Horizons'
     identifier: Gilmok's
