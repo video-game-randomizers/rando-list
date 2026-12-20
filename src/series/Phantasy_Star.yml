@@ -2,6 +2,9 @@ name: Phantasy Star
 comment: ''
 sub-series: []
 games:
+    Phantasy Star:
+        genres: []
+        platforms: []
     Phantasy Star II:
         genres: []
         platforms: []
@@ -10,20 +13,27 @@ games:
         platforms: []
 randomizers:
 -   games:
+    - Phantasy Star
+    identifier: odont's
+    url: https://odont.itch.io/phantasy-star-1-randomizer
+    ai: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
+-   games:
     - Phantasy Star II
-    identifier: LadyStarbird's
+    identifier: LadyStarbird's PSII
     url: https://github.com/MrStarbird/PSII-Randomizer/releases
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
     - 'Phantasy Star IV: The End of the Millennium'
-    identifier: LadyStarbird's, 2018
+    identifier: LadyStarbird's PStar4
     url: https://github.com/MrStarbird/PStar4-Randomizer
     updated-date: 1900-01-01
     added-date: 1900-01-01
 -   games:
     - 'Phantasy Star IV: The End of the Millennium'
-    identifier: Profound Disorder
+    identifier: Profound Distortion
     url: https://sites.google.com/view/ps4-pd/home
     updated-date: 1900-01-01
     added-date: 1900-01-01
