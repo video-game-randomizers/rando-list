@@ -331,6 +331,15 @@ randomizers:
     added-date: 1900-01-01
 -   games:
     - Final Fantasy VII
+    identifier: kozanryusui's Lifestream
+    url: https://github.com/kozanryusui/lifestream
+    opensource: true
+    multiworld: Archipelago
+    ai: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
+-   games:
+    - Final Fantasy VII
     identifier: Planet's Echoes
     url: https://planetsechoes.com
     opensource: true
