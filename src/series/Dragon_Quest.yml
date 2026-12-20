@@ -40,6 +40,10 @@ games:
         genres: []
         platforms: []
         sub-series: Monsters
+    'Dragon Quest Monsters: Joker 2 Professional':
+        genres: []
+        platforms: []
+        sub-series: Monsters
     'Dragon Quest Monsters 2: Cobi''s Journey':
         genres: []
         platforms: []
@@ -139,6 +143,14 @@ randomizers:
     - 'Dragon Quest Monsters: Joker 2'
     identifier: wire0n-misc's
     url: https://wire0n-misc.github.io/dqmj2-randomizer/
+    opensource: true
+    updated-date: 2026-12-20
+    added-date: 2026-12-20
+-   games:
+    - 'Dragon Quest Monsters: Joker 2 Professional'
+    identifier: saneezore's
+    url: https://saneezore.github.io/DQMJ2Pro_Translation/
+    comment: Randomizer bundled with a fan translation patch
     opensource: true
     updated-date: 2026-12-20
     added-date: 2026-12-20
